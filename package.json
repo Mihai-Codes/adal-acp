@@ -1,0 +1,25 @@
+{
+  "name": "adal-acp",
+  "version": "1.0.0",
+  "description": "ACP bridge for AdaL CLI - enables AdaL as an agent in Zed",
+  "main": "index.mjs",
+  "type": "module",
+  "bin": {
+    "adal-acp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "acp",
+    "adal",
+    "zed",
+    "agent"
+  ],
+  "author": "SylphAI",
+  "license": "MIT",
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^0.21.0"
+  }
+}
